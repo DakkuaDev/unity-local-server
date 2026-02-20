@@ -1,0 +1,82 @@
+/* Estilos adicionales personalizados */
+
+/* Tema oscuro */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    }
+
+    .container {
+        background: #0f3460;
+        color: #e0e0e0;
+    }
+
+    h2, h3 {
+        color: #00d4ff;
+    }
+
+    .feature-card {
+        background: #1a1a2e;
+        color: #e0e0e0;
+    }
+
+    .feature-card:hover {
+        background: #16213e;
+    }
+
+    footer {
+        background: #1a1a2e;
+        color: #999;
+    }
+}
+
+/* Animaciones adicionales */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.status-badge.success {
+    animation: pulse 2s infinite;
+}
+
+/* Scroll smooth */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus styles para accesibilidad */
+button:focus,
+a:focus {
+    outline: 3px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* Impresión */
+@media print {
+    body {
+        background: white;
+    }
+
+    .container {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    button {
+        display: none;
+    }
+}
